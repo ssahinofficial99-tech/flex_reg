@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    background-color: bisque;
+    padding: 10px 100px;
+}
+.navbar_brand{
+    max-width: 100px;
+}
+.navbar_brand img{
+    max-width: 50%
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navitems ul{
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+}
+.naviitems ul li{
+    margin-left: 20px;
+}
+.navitems ul li a{
+    font-size: 20px;
+    text-decoration: none;
+    color: rgb(220, 77, 77);
+}
+.navitems ul  li{
+    margin-left: 15px;
+}
